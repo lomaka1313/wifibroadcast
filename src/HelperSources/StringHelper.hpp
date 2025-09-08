@@ -9,6 +9,7 @@
 #include <sstream>
 #include <array>
 #include <vector>
+#include <cstdint>
 
 class StringHelper {
  public:
